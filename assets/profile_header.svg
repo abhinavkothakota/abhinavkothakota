@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 440" width="1280" height="440" role="img" aria-labelledby="title desc">
+  <title id="title">Abhinav Kothakota — Frontend Developer</title>
+  <desc id="desc">Good interfaces deserve good code. React, TypeScript, JavaScript. A dark green banner with a gently floating interface and code window.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#101813"/><stop offset=".62" stop-color="#111915"/><stop offset="1" stop-color="#18241c"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#b7f28b" stop-opacity=".12"/><stop offset="1" stop-color="#b7f28b" stop-opacity="0"/></radialGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#d0fbb1"/><stop offset="1" stop-color="#a5e775"/></linearGradient>
+    <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse"><path d="M44 0H0V44" fill="none" stroke="#b7f28b" stroke-opacity=".055"/></pattern>
+    <clipPath id="bounds"><rect x="1" y="1" width="1278" height="438" rx="22"/></clipPath>
+    <filter id="shadow" x="-25%" y="-35%" width="170%" height="180%"><feDropShadow dx="0" dy="12" stdDeviation="14" flood-color="#050a07" flood-opacity=".45"/></filter>
+  </defs>
+  <style>
+    .sans {font-family:Arial,Helvetica,sans-serif}
+    .mono {font-family:'Courier New',monospace}
+    @keyframes float {0%,100% {transform:translateY(0)} 50% {transform:translateY(-6px)}}
+    @keyframes flow {to {stroke-dashoffset:-36}}
+    @keyframes blink {0%,40%,100% {opacity:1} 60%,80% {opacity:.25}}
+    .float {animation:float 6s ease-in-out infinite}
+    .flow {animation:flow 5s linear infinite}
+    .cursor {animation:blink 3s ease-in-out infinite}
+    @media (prefers-reduced-motion:reduce) {.float,.flow,.cursor {animation:none}}
+  </style>
+  <g clip-path="url(#bounds)">
+    <rect width="1280" height="440" fill="url(#bg)"/>
+    <rect x="700" width="580" height="440" fill="url(#grid)"/>
+    <ellipse cx="1070" cy="210" rx="420" ry="350" fill="url(#glow)"/>
+    <path d="M768 -60L1160 500M942 -60L1334 500" stroke="#b7f28b" stroke-opacity=".06" fill="none"/>
+    <rect x="54" y="43" width="35" height="35" rx="10" fill="#b7f28b"/>
+    <path d="M66 54l-6 6.5 6 6.5m12-13 6 6.5-6 6.5m-7-16-3 19" fill="none" stroke="#152111" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="104" y="66" class="mono" font-size="17" font-weight="700" letter-spacing="2.2" fill="#eef5e9">ABHINAV KOTHAKOTA</text>
+    <text x="1219" y="65" text-anchor="end" class="mono" font-size="12" letter-spacing="1.4" fill="#93a28f">FRONTEND / UI &amp; UX</text>
+    <text x="54" y="169" class="sans" font-size="63" font-weight="700" letter-spacing="-2" fill="#f1f6ed">Good interfaces</text>
+    <text x="54" y="243" class="sans" font-size="63" font-weight="700" letter-spacing="-2" fill="#b7f28b">deserve good code.</text>
+    <text x="57" y="292" class="sans" font-size="20" fill="#abb8a6">React · TypeScript · JavaScript</text>
+    <path d="M56 333H708" stroke="#2a3a2d"/>
+    <circle cx="63" cy="369" r="4" fill="#b7f28b"/>
+    <text x="79" y="374" class="mono" font-size="12.5" letter-spacing="1.4" fill="#c4cebf">DESIGN WITH INTENT. BUILD WITH CARE.</text>
+    <g transform="translate(815 99)">
+      <path class="flow" d="M83 23C14 36-3 147 51 207S239 315 333 215" fill="none" stroke="#9ac979" stroke-opacity=".35" stroke-width="1.5" stroke-dasharray="4 8"/>
+      <g transform="rotate(5 210 136)">
+        <rect x="58" y="19" width="338" height="234" rx="15" fill="#17221c" stroke="#40503e" filter="url(#shadow)"/>
+        <path d="M59 62H395" stroke="#354331"/>
+        <circle cx="79" cy="40" r="3.5" fill="#c4d9b5"/><circle cx="92" cy="40" r="3.5" fill="#72846a"/><circle cx="105" cy="40" r="3.5" fill="#42513d"/>
+        <text x="122" y="45" class="mono" font-size="12" fill="#93a38a">experience.tsx</text>
+        <text x="80" y="99" class="mono" font-size="17" fill="#c0a9f4">const<tspan dx="8" fill="#e1e8dd">experience = {</tspan></text>
+        <text x="96" y="129" class="mono" font-size="17" fill="#b7c7ac">design:<tspan dx="8" fill="#b7f28b">"thoughtful",</tspan></text>
+        <text x="96" y="159" class="mono" font-size="17" fill="#b7c7ac">details:<tspan dx="8" fill="#b7f28b">"considered",</tspan></text>
+        <text x="96" y="189" class="mono" font-size="17" fill="#b7c7ac">builtWith:<tspan dx="8" fill="#b7f28b">"care"</tspan></text>
+        <text x="80" y="218" class="mono" font-size="17" fill="#e1e8dd">};</text>
+        <rect class="cursor" x="105" y="204" width="8" height="17" fill="#b7f28b"/>
+      </g>
+      <g class="float">
+        <g transform="rotate(-6 100 225)">
+          <rect x="-22" y="166" width="237" height="142" rx="16" fill="url(#accent)" filter="url(#shadow)"/>
+          <rect x="-2" y="184" width="29" height="29" rx="8" fill="#1a2916"/>
+          <path d="M5 199h15m-7-7 7 7-7 7" fill="none" stroke="#c0f299" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <text x="-2" y="241" class="sans" font-size="21" font-weight="700" letter-spacing="-.5" fill="#172413">Make it feel right.</text>
+          <text x="-1" y="267" class="sans" font-size="12.5" fill="#3a512b">From the first look to the last click.</text>
+          <path d="M-1 286H192" stroke="#779c5e" stroke-opacity=".5"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <rect x="1" y="1" width="1278" height="438" rx="22" fill="none" stroke="#33422f"/>
+</svg>
