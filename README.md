@@ -1,37 +1,82 @@
-<h1 align="center">Hi 👋, I'm K.Abhinav</h1>
-<h3 align="center">A passionate Front-End Development</h3>
-<img align="right" alt="Coding" width="400" src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif">
- 
+<a href="https://abhinavkothakota.framer.website/">
+  <img src="./assets/profile_header.svg" width="100%" alt="Abhinav Kothakota — Frontend Developer. Good interfaces deserve good code." />
+</a>
 
-
-
-- 🌱 I’m currently learning **Front-End Development**
-
-- 👯 I’m looking to collaborate on **Front-End Development**
-
-- 🤝 I’m looking for help with **Open Source**
-
-- 💬 Ask me about **React,Front-End,Gaming,Photography and Technology**
-
-- 📫 How to reach me **2003abhinavk@gmail.com**
-
-- 📄 Know about my experiences [Resume](https://drive.google.com/file/d/1mQZeC05ZNBAE2_wfi5DpyAihCklgI44D/view?usp=sharing)
-
-- ⚡ Fun fact **I'm a Photographer and competitive gamer**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/abhinavkothakota/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="abhinavkothakota/" height="30" width="40" /></a>
-<a href="https://instagram.com/abhinavteenu" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="abhinavteenu" height="30" width="40" /></a>
-<a href="https://www.codechef.com/users/darkmode69" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.1.0/icons/codechef.svg" alt="darkmode69" height="30" width="40" /></a>
-<a href="https://www.hackerrank.com/teenu2you" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="teenu2you" height="30" width="40" /></a>
+<p align="center">
+  <a href="https://abhinavkothakota.framer.website/"><b>Explore my portfolio ↗</b></a>
+  &nbsp; · &nbsp;
+  <a href="https://www.linkedin.com/in/abhinavkothakota/">LinkedIn</a>
+  &nbsp; · &nbsp;
+  <a href="./assets/Abhinav_Kothakota_CV.pdf">View CV</a>
+  &nbsp; · &nbsp;
+  <a href="mailto:abhinavkothakota79@gmail.com">Get in touch</a>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://babeljs.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/babeljs/babeljs-icon.svg" alt="babel" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mathworks.com/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png" alt="matlab" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.oracle.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.adobe.com/products/xd.html" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/adobe-xd.svg" alt="xd" width="40" height="40"/> </a> </p>
+## Hey, I’m Abhinav.
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=abhinavkothakota&show_icons=true&locale=en&layout=compact" alt="abhinavkothakota" /></p>
+I turn visual ideas into working websites. My sweet spot is **frontend development with a designer’s eye**: thoughtful layouts, responsive interfaces, and the small interactions that make a product feel good to use.
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=abhinavkothakota&show_icons=true&locale=en" alt="abhinavkothakota" /></p>
+At **Streevia**, I build websites for real estate and e-commerce brands. During my **Turing internship**, I worked on a **React + TypeScript product for VIBEE**, focusing on performance and clean state management.
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=abhinavkothakota&" alt="abhinavkothakota" /></p>
+**React · TypeScript · JavaScript · UI/UX · Full-stack projects**
+
+## A few things I’ve built
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <sub>01 / E-COMMERCE</sub>
+      <h3>InsideOut</h3>
+      <p><b>From picking a flavour to placing an order.</b></p>
+      <p>A full-stack gelato store with a product catalog, cart, authentication, payment integration, reviews, and an admin panel.</p>
+      <p><code>Node.js</code> <code>Express</code> <code>MongoDB</code> <code>Razorpay</code> <code>Tailwind CSS</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <sub>02 / REAL ESTATE</sub>
+      <h3>Rise With 9</h3>
+      <p><b>A clear path from interest to inquiry.</b></p>
+      <p>A mobile-friendly inquiry experience for The Trilight, with form validation and email-based submission.</p>
+      <p><code>React</code> <code>TypeScript</code> <code>Vite</code> <code>Tailwind CSS</code> <code>Framer Motion</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <sub>03 / PORTFOLIO</sub>
+      <h3>Shreeji</h3>
+      <p><b>Give the work room to speak.</b></p>
+      <p>A minimal, responsive portfolio designed and built in Framer, with smooth animation and a focus on the work.</p>
+      <p><code>Framer</code> <code>Responsive Design</code> <code>UI/UX</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <sub>04 / AUTOMOTIVE</sub>
+      <h3>CARPOINT</h3>
+      <p><b>Bring vehicle services onto the web.</b></p>
+      <p>A responsive automotive website with service listings, shopping cart pages, and checkout interfaces.</p>
+      <p><code>HTML</code> <code>CSS</code> <code>JavaScript</code></p>
+    </td>
+  </tr>
+</table>
+
+**[Explore my portfolio ↗](https://abhinavkothakota.framer.website/)** &nbsp; · &nbsp; [Browse my repositories ↗](https://github.com/abhinavkothakota?tab=repositories)
+
+## What I build with
+
+| Focus | Tools |
+| :--- | :--- |
+| **Frontend** | React, TypeScript, JavaScript, HTML, CSS, Tailwind CSS, Vite |
+| **Backend & integrations** | Node.js, Express, MongoDB, MySQL, Razorpay, AWS S3 |
+| **Design & workflow** | Framer, Figma, Photoshop, Git, VS Code |
+
+## Beyond the browser
+
+Photography and competitive gaming. I like finding the right frame, figuring out the next move, and getting the details right.
+
+---
+
+### Have something worth building?
+
+I’m open to frontend opportunities and creative web collaborations.
+
+**[Let’s talk →](mailto:abhinavkothakota79@gmail.com)**
+
+<sub>Abhinav Kothakota · Hyderabad, India</sub>
