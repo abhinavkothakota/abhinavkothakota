@@ -7,8 +7,6 @@
   &nbsp; · &nbsp;
   <a href="https://www.linkedin.com/in/abhinavkothakota/">LinkedIn</a>
   &nbsp; · &nbsp;
-  <a href="./assets/Abhinav_Kothakota_CV.pdf">View CV</a>
-  &nbsp; · &nbsp;
   <a href="mailto:abhinavkothakota79@gmail.com">Get in touch</a>
 </p>
 
